@@ -146,7 +146,6 @@ My research interests primarily include ***LLM Security*** and ***Physical AI***
 - When Context Gets Root: Privilege Escalation in LLM Harnesses. [Paper](https://arxiv.org/abs/2608.27299v1)
 - Zetta &zeta;: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence. [Paper](https://air-embodied-brain.github.io/zetta/)
 - Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots. [Paper](https://arxiv.org/abs/2607.02501)
-- Usability as a Weapon: Attacking the Safety of LLM-Based Code Generation via Usability Requirements. [Paper](https://arxiv.org/abs/2605.10133)
 - ActProbe: Action-Space Probe for Early Failure Detection of Generative Robot Policies. [Paper](https://arxiv.org/abs/2606.08508)
 - MemCompiler: Compile, Don't Inject -- State-Conditioned Memory for Embodied Agents. [Paper](https://arxiv.org/abs/2605.07594)
 - EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents. [Paper](https://arxiv.org/abs/2605.10332)
@@ -157,6 +156,11 @@ My research interests primarily include ***LLM Security*** and ***Physical AI***
 
 
 ### **Selected Publications** (chronological order)
+
+#### 2027
+
+- <span style="color:#1565C0"><strong>[AAAI 2027]</strong></span> Yue Li, Xiao Li, **Hao Wu**, Yue Zhang, Yechao Zhang, Yating Liu, Fengyuan Xu. Usability as a Weapon: Attacking the Safety of LLM-Based Code Generation via Usability Requirements. [Paper](https://arxiv.org/abs/2605.10133)
+
 
 #### 2026
 
