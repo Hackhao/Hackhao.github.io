@@ -159,6 +159,7 @@ My research interests primarily include ***LLM Security*** and ***Physical AI***
 
 #### 2027
 
+- <span style="color:#1565C0"><strong>[ToN]</strong></span> Fan Wu, Qiyuan Wu, **Hao Wu**, Zhaoyun Ding, Chao Chen, Shuang Gu, Feng Lyu. HyperPred: Multi-Scale Hyperbolic Framework for Scalable Temporal Link Prediction on Dynamic Networks.
 - <span style="color:#1565C0"><strong>[AAAI 2027]</strong></span> Yue Li, Xiao Li, **Hao Wu**, Yue Zhang, Yechao Zhang, Yating Liu, Fengyuan Xu. Usability as a Weapon: Attacking the Safety of LLM-Based Code Generation via Usability Requirements. [Paper](https://arxiv.org/abs/2605.10133)
 
 
