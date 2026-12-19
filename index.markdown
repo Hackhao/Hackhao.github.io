@@ -130,7 +130,7 @@ I am looking for highly motivated and self-driven students. If you are intereste
 I received my Bachelor degree in computer science from Nanjing University in Jul. 2016. I obtained my Ph.D. degree under the supervision of [Prof. Fengyuan Xu](https://cs.nju.edu.cn/fxu/index.htm) at Nanjing University in Dec. 2021.
 From Feb. 2022, I have joined the COSEC Research Center lead by [Prof. Sheng Zhong](https://cosec.nju.edu.cn/ae/82/c47361a568962/page.htm).
 
-My research interests primarily include ***Agent &hArr; Security***
+My research interests primarily include **Agent &hArr; Security**
 
 <!-- ### **News!**
 
