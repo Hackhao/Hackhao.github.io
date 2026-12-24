@@ -159,6 +159,7 @@ My research interests primarily include **Agent &#8644; Security**
 
 #### 2027
 
+- <span style="color:#1565C0"><strong>[Usenix 2027]</strong></span> Xingbang He, Yuanwei Cheng, Yi Qian, Haiyang Wei, Ligeng Chen, Zenan Fu, Linzhang Wang, Hao Wu, Bing Mao. Climbing the Instruction Hierarchy: Instruction Privilege Escalation in LLM Agents. 
 - <span style="color:#1565C0"><strong>[ICSE 2027]</strong></span> Yating Liu, Xing Su, **Hao Wu**, Sijin Li, Yuxi Cheng, Xiao Li, Fengyuan Xu, Sheng Zhong. From Bytecode to Intent: Evidence-Grounded Verification for  Adversarial Smart Contract Detection. 
 - <span style="color:#1565C0"><strong>[INFOCOM 2027]</strong></span> Shucheng Li, Lei Yin, Kai Qian, Fan Wu, **Hao Wu**, Feng Lyu. GCEM: Group-Chat Ecology Modeling for Multi-Agent Dialogue Synthesis in Network Operations.
 - <span style="color:#1565C0"><strong>[ToN]</strong></span> Fan Wu, Qiyuan Wu, **Hao Wu**, Zhaoyun Ding, Chao Chen, Shuang Gu, Feng Lyu. HyperPred: Multi-Scale Hyperbolic Framework for Scalable Temporal Link Prediction on Dynamic Networks.
